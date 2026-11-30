@@ -90,7 +90,7 @@ export default function Gallery() {
         <a className="pill gold big" href={MAIL}>Book a consultation</a>
       </section>
 
-      <footer className="footer wrap"><span>© 2026 Joy Edebo</span><span>Scent · Space · Lifestyle</span></footer>
+      <footer className="footer wrap"><span>© 2026 Joy Edebo Idoko</span><span>Scent · Space · Lifestyle</span></footer>
 
       {cur && (
         <div className="lb" role="dialog" aria-modal="true" aria-label={cur.title} onClick={() => setOpen(null)}>

@@ -3,7 +3,7 @@ import Nav from "@/components/Nav";
 import CopyButton from "@/components/CopyButton";
 
 export const metadata: Metadata = {
-  title: "Contact | Joy Edebo, Scent Doctor",
+  title: "Contact | Joy Edebo Idoko, Scent Doctor",
   description: "Book a scent consultation with me on WhatsApp or by email.",
 };
 
@@ -63,7 +63,7 @@ export default function Contact() {
         <ul>{tips.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}</ul>
       </section>
 
-      <footer className="footer wrap"><span>© 2026 Joy Edebo</span><span>Scent · Space · Lifestyle</span></footer>
+      <footer className="footer wrap"><span>© 2026 Joy Edebo Idoko</span><span>Scent · Space · Lifestyle</span></footer>
     </main>
   );
 }

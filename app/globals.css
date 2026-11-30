@@ -281,7 +281,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:.95;lette
   .sn-end{margin-left:auto}
   .sn-burger{display:grid}
   .sn-logo img{height:54px}
-  .sn-menu{display:flex;flex-direction:column;gap:2px;margin-top:10px;padding:12px;border-radius:28px;background:rgba(250,246,244,.97);backdrop-filter:blur(14px);box-shadow:0 20px 50px rgba(58,18,32,.18);transform-origin:top;opacity:0;visibility:hidden;transform:translateY(-8px) scale(.98);transition:opacity .25s,transform .25s,visibility .25s}
+  .sn-menu{position:absolute;top:82px;left:0;right:0;display:flex;flex-direction:column;gap:2px;margin:0;padding:12px;border-radius:28px;background:rgba(250,246,244,.97);backdrop-filter:blur(14px);box-shadow:0 20px 50px rgba(58,18,32,.18);transform-origin:top;opacity:0;visibility:hidden;transform:translateY(-8px) scale(.98);transition:opacity .25s,transform .25s,visibility .25s}
   .sn-menu.open{opacity:1;visibility:visible;transform:none}
   .sn-menu a:not(.pill){font-family:var(--serif);font-size:34px;line-height:1;padding:16px 18px;border-bottom:1px solid #eadfdf;display:flex;align-items:center;justify-content:space-between}
   .sn-menu a:not(.pill)[aria-current="page"]{color:var(--rose)}
@@ -289,6 +289,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:.95;lette
   .sn-menu .pill{margin-top:12px;text-align:center;padding:16px}
 }
 @media(max-width:520px){.sn-book{display:none}}
+
+button,a{touch-action:manipulation}
+.gal-seg button{min-height:44px}
 
 
 /* ===== Contact page: append to globals.css ===== */

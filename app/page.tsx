@@ -14,8 +14,8 @@ const IMG = {
   residential: u("1643717714673-830d9cb8ea26"), // leather sofa + scented candle
   hospitality: u("1759038086403-c607d67bb245"), // hotel lobby, curved wood walls
   commercial: u("1758448500688-3ababa93fd67"),  // marble reception, pendant lights
-  model1: "/model/a.JPG",
-  model2: "/model/b.JPG",
+  model1: "/model/a-optimized.jpg",
+  model2: "/model/b-optimized.jpg",
 };
 
 const families = [
@@ -67,7 +67,7 @@ export default function Home() {
         <div className="smoke s1" /><div className="smoke s2" /><div className="smoke s3" />
         <div className="orb" />
         <h1 className="hero-title"><span className="t1">Scent</span><span className="t2">is</span><span className="t3">memory</span></h1>
-        <img className="portrait" src="/hero/joy.png" alt="Portrait of me, Joy Edebo, professional scent doctor" />
+        <img className="portrait" src="/hero/joy.png" alt="Portrait of me, Joy Edebo Idoko, professional scent doctor" />
         <div className="hero-left">
           <p>Fragrance strategy and scent curation for people, brands and spaces that want to be remembered.</p>
           <div className="hero-cta"><a className="pill solid" href="#space">See what I do</a><a className="pill ghost" href="#lifestyle">Meet me</a></div>
@@ -98,7 +98,7 @@ export default function Home() {
         <div className="practice-body">
           <p className="lead">I turn the invisible language of scent into atmosphere you can feel, remember and return to.</p>
           <p>I combine technical knowledge of fragrance composition with refined taste to scent homes, businesses and hospitality spaces. Every individual, brand and environment has an identity. It deserves a scent that says so.</p>
-          <p className="sig">Joy Edebo</p>
+          <p className="sig">Joy Edebo Idoko</p>
         </div>
       </section>
 
@@ -142,8 +142,8 @@ export default function Home() {
       <section className="lifestyle" id="lifestyle">
         <div className="wrap life-grid">
           <div className="life-imgs">
-            <img className="li-a" src={IMG.model1} alt="Studio portrait with pearls and satin gloves" loading="lazy" />
-            <img className="li-b" src={IMG.model2} alt="Editorial portrait in a white top" loading="lazy" />
+            <img className="li-a" src={IMG.model1} alt="Studio portrait with pearls and satin gloves" loading="eager" fetchPriority="low" decoding="async" />
+            <img className="li-b" src={IMG.model2} alt="Editorial portrait in a white top" loading="eager" fetchPriority="low" decoding="async" />
           </div>
           <div className="life-copy">
             <h2>Scent is worn. Presence is seen.</h2>
@@ -156,7 +156,7 @@ export default function Home() {
 
       <section className="quote">
         <img src={IMG.hospitality} alt="" loading="lazy" />
-        <blockquote>Every space deserves an identity, and every identity deserves a signature scent.<cite>Joy Edebo</cite></blockquote>
+        <blockquote>Every space deserves an identity, and every identity deserves a signature scent.<cite>Joy Edebo Idoko</cite></blockquote>
       </section>
 
       <section className="closing wrap">
@@ -165,7 +165,7 @@ export default function Home() {
         <a className="pill gold big" href={MAIL}>edebojoy900@gmail.com</a>
       </section>
 
-      <footer className="footer wrap"><span>© 2026 Joy Edebo</span><span>Scent · Space · Lifestyle</span></footer>
+      <footer className="footer wrap"><span>© 2026 Joy Edebo Idoko</span><span>Scent · Space · Lifestyle</span></footer>
     </main>
   );
 }
